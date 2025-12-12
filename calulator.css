@@ -1,0 +1,40 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: snow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.calc{
+    padding: 20px;
+    border-radius: 20px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 0  10px rgb(0, 0, 0);
+}
+input{
+    width: 90%;
+    padding: 8px;
+    margin: 10px 0;
+    font-size: 16px;
+}
+button{
+    padding: 10px 15px;
+    margin: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+#l{
+   margin-top: 0px;
+   font-style: italic
+   ;
+}
+h2{
+   margin-bottom: 2px;
+}
+#result{
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
